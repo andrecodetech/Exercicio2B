@@ -1,1 +1,5 @@
 # Exercicio2B
+
+
+
+alterado
